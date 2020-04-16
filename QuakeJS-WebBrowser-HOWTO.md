@@ -1,4 +1,4 @@
-TODO: blurb
+During the Covid-19 Lockdown of 2020, my friends from university and I were looking for a First-Person Shooter that could be played online, which is easy to setup and could work on Windows, Linux or mobile. Good thing Quake now runs in a browser.
 
 1. Fire up a browser capable of running JS (suggested: Chrome)
 2. http://www.quakejs.com
