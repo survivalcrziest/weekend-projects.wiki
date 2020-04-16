@@ -7,7 +7,9 @@ Raspberry Pi, with it's low power usage and highly performant network stack, is 
 93.93.128.193   mirrordirector.raspbian.org
 93.93.128.191   archive.raspbian.org
 ```
+
     2. Update `/etc/apt/sources.list`:
+
 ```
 # deb http://mirrordirector.raspbian.org/raspbian/ wheezy main contrib non-free rpi
 deb http://legacy.raspbian.org/raspbian/ wheezy main contrib non-free rpi
