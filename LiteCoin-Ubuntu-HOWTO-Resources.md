@@ -1,3 +1,5 @@
+2019.12.27
+
 TODO: Blurb
 
 1. Update Ubuntu
