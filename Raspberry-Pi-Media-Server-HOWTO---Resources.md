@@ -1,3 +1,5 @@
+2019.08.10
+
 Raspberry Pi, with it's low power usage and highly performant network stack, is ideal to hook up to an external hard drive and use as a Media Server at home. Moreover, with VLC Player on my phone and Chromecast, I can basically stream from the Pi to my TV.
 
 * A tutorial that works: https://www.raspberrypi.org/forums/viewtopic.php?t=56149
