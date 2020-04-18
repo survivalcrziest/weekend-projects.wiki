@@ -1,6 +1,10 @@
 2019.12.27
 
 TODO: Blurb
+ - LC vs BC
+ - Solo vs Pool
+ - Stratum
+ - hw vs sw wallets
 
 1. Update Ubuntu
    * GRUB fix: https://askubuntu.com/questions/452631/ubuntu-14-04-doesn-t-boot-after-upgrade-from-12-04-installed-inside-windows-8-1
@@ -11,4 +15,20 @@ TODO: Blurb
     * https://www.mvps.net/docs/install-nvidia-drivers-ubuntu-18-04-lts-bionic-beaver-linux/
     * https://linoxide.com/linux-how-to/install-nvidia-drivers-ubuntu/
 
-3. Install LiteCoin client (TODO)
+3. Install and setup a **Crypto Wallet**. Instructions for **LiteCoin Core** client:
+    * "Getting Started": https://litecoin.info/index.php/Main_Page
+    * It's helpful to start with the GUI (`litecoin-qt`) to figure things out and later switch to the CLI version (`litecoind`) for better performance: https://litecoin.info/index.php/Litecoin.conf
+    * Get bootstrap.dat to speed up the initial time taken by the LiteCoin Core to sync with the current blockchain: https://litecoin.info/index.php/Bootstrap.dat
+
+4. Install and setup a **Mining Software**. Instructions for **CPU Miner**:
+    * A fairly comprehensive guide is here: https://ubuntuhak.blogspot.com/2013/04/litecoin-basics-and-ubuntu.html
+        * I chose [CPU Miner](https://github.com/pooler/cpuminer) (`minerd`) as the back end to do the actual mining. Integrating it with LiteCoin involves essentially placing it in the same folder as the LiteCoin Core client
+    * More details on CPU Miner: https://bitcointalk.org/index.php?topic=55038.0
+
+5. Solo Mining
+    * In the initial days of cryptocurrency mining, it was possible to mine "solo" - using your own CPU/GPU. Later on joining "mining pools" became more effective, because the cost of owning and operating [custom mining hardware](https://coincentral.com/best-litecoin-mining-hardware/) as an individual miner began to outweigh potential rewards. More info: https://www.investopedia.com/terms/m/mining-pool.asp
+    * Solo mining is now largely considered a waste of time, but makes for a decent exploratory project
+    * Here's a guide: https://forums.evga.com/Guide-How-To-Solo-Mine-m2091247.aspx
+    * And some troubleshooting tips:
+        * https://litecointalk.io/t/litecoin-qt-server-configuration/13303
+        * https://github.com/litecoin-project/litecoin/issues/368
