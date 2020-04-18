@@ -30,6 +30,7 @@
     * More details on CPU Miner: https://bitcointalk.org/index.php?topic=55038.0
 
 #### 5. Solo Mining
+
     * In the initial days of cryptocurrency mining, it was possible to mine "solo" - using your own CPU/GPU. Later on joining "mining pools" became more effective, because the cost of owning and operating [custom mining hardware](https://coincentral.com/best-litecoin-mining-hardware/) as an individual miner began to outweigh potential rewards. More info: https://www.investopedia.com/terms/m/mining-pool.asp
     * Solo mining is now largely considered a waste of time, but makes for a decent exploratory project
     * Here's a guide: https://forums.evga.com/Guide-How-To-Solo-Mine-m2091247.aspx
