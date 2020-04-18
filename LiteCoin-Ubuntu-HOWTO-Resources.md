@@ -6,7 +6,7 @@
     * **Which cryptocurrency?** BitCoin was the original, but it has since been copied (technically, forked). I was tempted to try out Ethereum. Eventually I settled on LiteCoin since it seemed the simplest and most straightforward to start out with, even though it's not the most valuable. 
         * Major difference: BitCoin uses SHA-256 algorithm for proof-of-work, whereas LiteCoin uses Scrypt. Why is this significant? See next point. 
     * **Mining Software: CPU, GPU, Custom Hardware or Cloud** I chose CPU since my goal was to understand the tech. If you want to make money, you're reading the wrong guide :)
-    * **Solo vs Pool** If you want to get a non-negative RoI, you should join a mining pool. See [Solo Mining](#solo-mining) below
+    * **Solo vs Pool** If you want to get a non-negative RoI, you should join a mining pool. See [Solo Mining](https://github.com/survivalcrziest/weekend-projects/wiki/LiteCoin-Ubuntu-HOWTO-Resources#solo-mining) below
         * You might also want to read up on [Stratum](https://en.bitcoin.it/wiki/Stratum_mining_protocol), an overlay protocol to support pooled mining, as a replacement for the older getwork protocol
     * **Software vs Hardware Wallets** Hardware Wallets like [Ledger](https://www.ledger.com/) are cool but not essential for beginners
 
