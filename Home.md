@@ -1,6 +1,6 @@
 Welcome to the weekend-projects wiki!
 
-* [Raspberry-Pi-Media-Server-HOWTO](https://github.com/survivalcrziest/weekend-projects/wiki/Raspberry-Pi-Media-Server-HOWTO)
-* [LiteCoin-Ubuntu-HOWTO](https://github.com/survivalcrziest/weekend-projects/wiki/LiteCoin-Ubuntu-HOWTO)
-* [QuakeJS-WebBrowser-HOWTO](https://github.com/survivalcrziest/weekend-projects/wiki/QuakeJS-WebBrowser-HOWTO)
+* [Raspberry Pi Media Server HOWTO](https://github.com/survivalcrziest/weekend-projects/wiki/Raspberry-Pi-Media-Server-HOWTO)
+* [LiteCoin Ubuntu HOWTO](https://github.com/survivalcrziest/weekend-projects/wiki/LiteCoin-Ubuntu-HOWTO)
+* [QuakeJS WebBrowser HOWTO](https://github.com/survivalcrziest/weekend-projects/wiki/QuakeJS-WebBrowser-HOWTO)
 * [Older Projects](https://survivalofthecraziest.wordpress.com/category/better-software-2/projects/)
